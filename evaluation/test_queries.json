@@ -1,0 +1,177 @@
+[
+  {
+    "query": "Suggest polo shirts under 3000 with good reviews",
+    "expected_keyword": "polo",
+    "max_price": 3000,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "What are customers saying about polo shirts?",
+    "expected_keyword": "polo",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest casual shirts under 2000",
+    "expected_keyword": "shirt",
+    "max_price": 2000,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Recommend men's clothing with positive reviews",
+    "expected_keyword": "men",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest women's tops under 2500",
+    "expected_keyword": "women",
+    "max_price": 2500,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Find baby clothes under 1000",
+    "expected_keyword": "baby",
+    "max_price": 1000,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest comfortable clothing with good customer feedback",
+    "expected_keyword": "comfortable",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Which products have the best customer reviews?",
+    "expected_keyword": "review",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Show me highly rated products under 1500",
+    "expected_keyword": "rating",
+    "max_price": 1500,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest affordable clothing under 1000",
+    "expected_keyword": "clothing",
+    "max_price": 1000,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "What do verified buyers say about shirts?",
+    "expected_keyword": "shirt",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Recommend products with no major complaints",
+    "expected_keyword": "complaint",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest office wear under 3000",
+    "expected_keyword": "office",
+    "max_price": 3000,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Find activewear for men under 2500",
+    "expected_keyword": "active",
+    "max_price": 2500,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest summer clothes with positive reviews",
+    "expected_keyword": "summer",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest running shoes under 3000",
+    "expected_keyword": "shoe",
+    "max_price": 3000,
+    "should_use_reviews": true,
+    "expected_no_result": true
+  },
+  {
+    "query": "Suggest wireless headphones under 5000",
+    "expected_keyword": "headphone",
+    "max_price": 5000,
+    "should_use_reviews": false,
+    "expected_no_result": true
+  },
+  {
+    "query": "Suggest a gaming laptop under 100",
+    "expected_keyword": "laptop",
+    "max_price": 100,
+    "should_use_reviews": false,
+    "expected_no_result": true
+  },
+  {
+    "query": "Recommend a refrigerator under 5000",
+    "expected_keyword": "refrigerator",
+    "max_price": 5000,
+    "should_use_reviews": false,
+    "expected_no_result": true
+  },
+  {
+    "query": "Suggest a smartphone under 2000",
+    "expected_keyword": "smartphone",
+    "max_price": 2000,
+    "should_use_reviews": false,
+    "expected_no_result": true
+  },
+  {
+    "query": "Hi",
+    "expected_keyword": null,
+    "max_price": null,
+    "should_use_reviews": false,
+    "expected_no_result": false
+  },
+  {
+    "query": "What can you help me with?",
+    "expected_keyword": null,
+    "max_price": null,
+    "should_use_reviews": false,
+    "expected_no_result": false
+  },
+  {
+    "query": "Can you compare products based on reviews?",
+    "expected_keyword": "review",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Find budget-friendly products with high ratings",
+    "expected_keyword": "rating",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  },
+  {
+    "query": "Suggest products that customers say are comfortable",
+    "expected_keyword": "comfortable",
+    "max_price": null,
+    "should_use_reviews": true,
+    "expected_no_result": false
+  }
+]

@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-groq
+langgraph
+streamlit
+python-dotenv
+pandas
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+mcp[cli]<2
